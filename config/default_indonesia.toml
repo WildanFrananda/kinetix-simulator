@@ -1,0 +1,56 @@
+[simulation]
+seed = 20261216
+start_date = "2026-01-01"
+days = 365
+buyer_count = 4000
+merchant_count = 120
+courier_count = 180
+product_count = 600
+base_daily_sessions = 450.0
+currency = "IDR"
+
+[calendar]
+payday_start_day = 25
+payday_end_day = 2
+payday_multiplier = 1.48
+twin_date_multiplier = 1.65
+harbolnas_11_11_multiplier = 3.20
+harbolnas_12_12_multiplier = 3.60
+ramadan_start_date = "2026-02-18"
+ramadan_end_date = "2026-03-19"
+lebaran_start_date = "2026-03-20"
+lebaran_end_date = "2026-03-25"
+ramadan_multiplier = 1.55
+lebaran_drop_multiplier = 0.68
+weekend_multiplier = 1.18
+
+[distributions]
+zipf_exponent = 1.12
+dirichlet_alpha = 0.45
+basket_lognormal_mu = 11.85
+basket_lognormal_sigma = 0.72
+hawkes_branching_ratio = 0.58
+hawkes_decay_per_hour = 1.40
+flash_sale_trigger_probability = 0.08
+price_elasticity_beta = -1.65
+courier_gps_noise_meters = 18.0
+base_rating_intercept = 2.10
+delay_rating_penalty = 0.85
+
+[fraud]
+account_takeover_rate = 0.0018
+promo_voucher_abuse_rate = 0.0030
+fake_order_brushing_rate = 0.0022
+velocity_card_testing_rate = 0.0015
+collusion_rate = 0.0013
+collusion_ring_count = 6
+brushing_ring_count = 8
+
+[live]
+buyer_workers = 8
+seller_workers = 2
+courier_workers = 6
+max_requests_per_second = 20.0
+tick_interval_ms = 250
+duration_seconds = 60
+telemetry_batch_size = 4

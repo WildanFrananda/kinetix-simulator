@@ -1,0 +1,103 @@
+[metadata]
+effective_date = "2026-12-16"
+currency = "IDR"
+usd_to_idr_rate = 16200.0
+source_note = "Dated IDR category pricing and fallback weight table for Official Store ABO imports (OS-D6)."
+strip_brand_prefixes = [
+  "Amazon Basics",
+  "Amazon Essentials",
+  "Amazon Brand",
+  "AmazonCommercial",
+  "Stone & Beam",
+  "Rivet",
+  "Solimo",
+  "Mama Bear",
+  "Presto!",
+  "Pinzon",
+  "Goodthreads",
+  "Daily Ritual",
+  "Core 10",
+  "Lark & Ro",
+  "Buttoned Down",
+  "Happy Belly",
+  "Wickedly Prime",
+  "206 Collective",
+  "Find.",
+  "Movian",
+  "Alkove",
+  "Eono",
+  "Umi",
+  "Pama"
+]
+
+[categories.apparel]
+base_price_idr = 185000
+price_per_kg_idr = 45000
+fallback_weight_grams = 320
+initial_stock_quantity = 60
+
+[categories.footwear]
+base_price_idr = 395000
+price_per_kg_idr = 75000
+fallback_weight_grams = 850
+initial_stock_quantity = 40
+
+[categories.accessories]
+base_price_idr = 225000
+price_per_kg_idr = 90000
+fallback_weight_grams = 160
+initial_stock_quantity = 55
+
+[categories.electronics]
+base_price_idr = 465000
+price_per_kg_idr = 120000
+fallback_weight_grams = 420
+initial_stock_quantity = 35
+
+[categories.home-furniture]
+base_price_idr = 685000
+price_per_kg_idr = 55000
+fallback_weight_grams = 3200
+initial_stock_quantity = 20
+
+[categories.kitchen-dining]
+base_price_idr = 215000
+price_per_kg_idr = 48000
+fallback_weight_grams = 950
+initial_stock_quantity = 45
+
+[categories.grocery-beverages]
+base_price_idr = 68000
+price_per_kg_idr = 28000
+fallback_weight_grams = 500
+initial_stock_quantity = 120
+
+[categories.beauty-personal-care]
+base_price_idr = 135000
+price_per_kg_idr = 65000
+fallback_weight_grams = 260
+initial_stock_quantity = 80
+
+[categories.bags-luggage]
+base_price_idr = 345000
+price_per_kg_idr = 62000
+fallback_weight_grams = 780
+initial_stock_quantity = 35
+
+[categories.sports-outdoors]
+base_price_idr = 295000
+price_per_kg_idr = 58000
+fallback_weight_grams = 1100
+initial_stock_quantity = 30
+
+[categories.books-stationery]
+base_price_idr = 95000
+price_per_kg_idr = 35000
+fallback_weight_grams = 380
+initial_stock_quantity = 75
+
+[categories.toys-baby]
+base_price_idr = 175000
+price_per_kg_idr = 52000
+fallback_weight_grams = 540
+initial_stock_quantity = 50

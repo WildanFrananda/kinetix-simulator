@@ -1,0 +1,20 @@
+language: "en-US"
+reviews:
+  profile: "assertive"
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "main"
+      - "development"
+  path_instructions:
+    - path: "src/**"
+      instructions: |
+        - Enforce Kinetix Rust house rules: zero comments in source code, English only, explicit `return` on every function, zero hardcoded fallback secrets or URLs, and clippy clean with `-D warnings`.
+        - Verify the D5 lab-only host guard cannot be bypassed to target public or production domains.
+        - Verify domain simulation code stays deterministic (seeded ChaCha8Rng) with zero I/O or global random state.
+    - path: "tests/**"
+      instructions: |
+        - Ensure zero comments in test files, explicit `return` on every function, and real deterministic assertions without mocked fake metrics.
+chat:
+  auto_reply: true

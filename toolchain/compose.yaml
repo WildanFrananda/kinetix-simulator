@@ -1,0 +1,16 @@
+name: kinetix-simulator-toolchain
+
+services:
+  toolchain:
+    build:
+      context: .
+    image: kinetix-simulator-toolchain:local
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+      - cargo_registry:/usr/local/cargo/registry
+      - cargo_target:/workspace/target
+
+volumes:
+  cargo_registry:
+  cargo_target:

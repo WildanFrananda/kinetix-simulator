@@ -1,0 +1,8 @@
+/target
+/output
+/.env
+**/*.parquet
+**/*.jsonl
+**/*.tar
+**/*.gz
+.DS_Store

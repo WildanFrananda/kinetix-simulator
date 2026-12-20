@@ -1,0 +1,10 @@
+stages:
+  - verify
+
+verify:
+  stage: verify
+  image: rust:1.98-slim-bookworm
+  before_script:
+    - rustup component add rustfmt clippy
+  script:
+    - ./bin/ci
